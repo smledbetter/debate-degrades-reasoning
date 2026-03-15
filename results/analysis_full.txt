@@ -1,0 +1,321 @@
+Total results: 2100
+Valid (no error): 2100
+With response: 1912
+
+======================================================================
+LOGIC DATASET — FALLACY DETECTION ACCURACY
+======================================================================
+
+C1:SinglePass (n=130, json_failures=0):
+  Detection:      127/130 (97.7%)
+  Classification: 93/130 (71.5%)
+
+  Fallacy Type                    Detection  Classification     n
+  ------------------------------ ---------- --------------- -----
+  ad hominem                           100%             80%    10
+  ad populum                           100%             70%    10
+  appeal to emotion                    100%             90%    10
+  circular reasoning                   100%            100%    10
+  equivocation                          90%             40%    10
+  fallacy of credibility                90%             60%    10
+  fallacy of extension                 100%             60%    10
+  fallacy of logic                     100%             90%    10
+  fallacy of relevance                  90%             80%    10
+  false causality                      100%             70%    10
+  false dilemma                        100%             70%    10
+  faulty generalization                100%             40%    10
+  intentional                          100%             80%    10
+
+C1.5:MultiPass (n=130, json_failures=0):
+  Detection:      126/130 (96.9%)
+  Classification: 97/130 (74.6%)
+
+  Fallacy Type                    Detection  Classification     n
+  ------------------------------ ---------- --------------- -----
+  ad hominem                           100%            100%    10
+  ad populum                           100%             80%    10
+  appeal to emotion                    100%             70%    10
+  circular reasoning                   100%             90%    10
+  equivocation                          90%             50%    10
+  fallacy of credibility                90%             60%    10
+  fallacy of extension                 100%             80%    10
+  fallacy of logic                     100%             80%    10
+  fallacy of relevance                  90%             80%    10
+  false causality                      100%             90%    10
+  false dilemma                        100%             70%    10
+  faulty generalization                100%             40%    10
+  intentional                           90%             80%    10
+
+C2:Debate (n=130, json_failures=0):
+  Detection:      116/130 (89.2%)
+  Classification: 85/130 (65.4%)
+
+  Fallacy Type                    Detection  Classification     n
+  ------------------------------ ---------- --------------- -----
+  ad hominem                           100%             90%    10
+  ad populum                            90%             70%    10
+  appeal to emotion                     60%             60%    10
+  circular reasoning                    90%             90%    10
+  equivocation                          80%             50%    10
+  fallacy of credibility                80%             50%    10
+  fallacy of extension                 100%             60%    10
+  fallacy of logic                     100%             90%    10
+  fallacy of relevance                  80%             80%    10
+  false causality                      100%             70%    10
+  false dilemma                        100%             70%    10
+  faulty generalization                100%             30%    10
+  intentional                           80%             40%    10
+
+C2.5:Warrant (n=130, json_failures=0):
+  Detection:      116/130 (89.2%)
+  Classification: 89/130 (68.5%)
+
+  Fallacy Type                    Detection  Classification     n
+  ------------------------------ ---------- --------------- -----
+  ad hominem                           100%             90%    10
+  ad populum                           100%             70%    10
+  appeal to emotion                     70%             50%    10
+  circular reasoning                    90%             90%    10
+  equivocation                          80%             50%    10
+  fallacy of credibility                80%             60%    10
+  fallacy of extension                 100%             60%    10
+  fallacy of logic                     100%             90%    10
+  fallacy of relevance                  80%             80%    10
+  false causality                      100%             80%    10
+  false dilemma                        100%             80%    10
+  faulty generalization                 90%             30%    10
+  intentional                           70%             60%    10
+
+C3:Argdown (n=130, json_failures=0):
+  Detection:      112/130 (86.2%)
+  Classification: 82/130 (63.1%)
+
+  Fallacy Type                    Detection  Classification     n
+  ------------------------------ ---------- --------------- -----
+  ad hominem                            90%             90%    10
+  ad populum                            90%             70%    10
+  appeal to emotion                     60%             40%    10
+  circular reasoning                    90%             90%    10
+  equivocation                          60%             40%    10
+  fallacy of credibility                80%             50%    10
+  fallacy of extension                 100%             60%    10
+  fallacy of logic                     100%             90%    10
+  fallacy of relevance                  90%             70%    10
+  false causality                      100%             70%    10
+  false dilemma                        100%             70%    10
+  faulty generalization                 90%             50%    10
+  intentional                           70%             30%    10
+
+C4:ArgGated (n=130, json_failures=0):
+  Detection:      10/130 (7.7%)
+  Classification: 5/130 (3.8%)
+  Per-protocol:   10/12 (83.3%) [118 inconclusive excluded]
+
+  Fallacy Type                    Detection  Classification     n
+  ------------------------------ ---------- --------------- -----
+  ad hominem                            20%              0%    10
+  ad populum                            10%              0%    10
+  appeal to emotion                     20%             10%    10
+  circular reasoning                     0%              0%    10
+  equivocation                           0%              0%    10
+  fallacy of credibility                10%             10%    10
+  fallacy of extension                   0%              0%    10
+  fallacy of logic                      10%             10%    10
+  fallacy of relevance                   0%              0%    10
+  false causality                       10%              0%    10
+  false dilemma                         20%             20%    10
+  faulty generalization                  0%              0%    10
+  intentional                            0%              0%    10
+
+C5:OpusDebate (n=130, json_failures=0):
+  Detection:      120/130 (92.3%)
+  Classification: 92/130 (70.8%)
+
+  Fallacy Type                    Detection  Classification     n
+  ------------------------------ ---------- --------------- -----
+  ad hominem                            90%             80%    10
+  ad populum                           100%             70%    10
+  appeal to emotion                     70%             60%    10
+  circular reasoning                   100%             90%    10
+  equivocation                          90%             60%    10
+  fallacy of credibility                90%             60%    10
+  fallacy of extension                 100%             60%    10
+  fallacy of logic                     100%             80%    10
+  fallacy of relevance                  80%             80%    10
+  false causality                      100%             90%    10
+  false dilemma                        100%             80%    10
+  faulty generalization                100%             40%    10
+  intentional                           80%             70%    10
+
+C6:OpusArgdown (n=50, json_failures=0):
+  Detection:      43/50 (86.0%)
+  Classification: 35/50 (70.0%)
+
+  Fallacy Type                    Detection  Classification     n
+  ------------------------------ ---------- --------------- -----
+  ad populum                           100%             70%    10
+  appeal to emotion                     60%             50%    10
+  circular reasoning                    90%             60%    10
+  fallacy of relevance                  80%             70%    10
+  false causality                      100%            100%    10
+
+C7:ArgdownSolo (n=130, json_failures=9):
+  Detection:      112/130 (86.2%)
+  Classification: 82/130 (63.1%)
+
+  Fallacy Type                    Detection  Classification     n
+  ------------------------------ ---------- --------------- -----
+  ad hominem                            90%             80%    10
+  ad populum                           100%             80%    10
+  appeal to emotion                     80%             70%    10
+  circular reasoning                    80%             80%    10
+  equivocation                          90%             40%    10
+  fallacy of credibility                70%             40%    10
+  fallacy of extension                  90%             60%    10
+  fallacy of logic                      90%             80%    10
+  fallacy of relevance                  80%             80%    10
+  false causality                      100%             80%    10
+  false dilemma                         80%             50%    10
+  faulty generalization                 80%             20%    10
+  intentional                           90%             60%    10
+
+C8:Complementary (n=130, json_failures=0):
+  Detection:      127/130 (97.7%)
+  Classification: 95/130 (73.1%)
+
+  Fallacy Type                    Detection  Classification     n
+  ------------------------------ ---------- --------------- -----
+  ad hominem                           100%             90%    10
+  ad populum                           100%             70%    10
+  appeal to emotion                    100%             80%    10
+  circular reasoning                   100%            100%    10
+  equivocation                          90%             70%    10
+  fallacy of credibility                90%             60%    10
+  fallacy of extension                 100%             60%    10
+  fallacy of logic                     100%             90%    10
+  fallacy of relevance                 100%             80%    10
+  false causality                      100%             90%    10
+  false dilemma                        100%             80%    10
+  faulty generalization                100%             30%    10
+  intentional                           90%             50%    10
+
+C9:Routing (n=130, json_failures=5):
+  Detection:      120/130 (92.3%)
+  Classification: 84/130 (64.6%)
+
+  Fallacy Type                    Detection  Classification     n
+  ------------------------------ ---------- --------------- -----
+  ad hominem                           100%             90%    10
+  ad populum                            90%             50%    10
+  appeal to emotion                    100%             80%    10
+  circular reasoning                   100%            100%    10
+  equivocation                          90%             50%    10
+  fallacy of credibility                70%             40%    10
+  fallacy of extension                 100%             70%    10
+  fallacy of logic                      90%             70%    10
+  fallacy of relevance                 100%             80%    10
+  false causality                      100%             80%    10
+  false dilemma                         80%             60%    10
+  faulty generalization                100%             20%    10
+  intentional                           80%             50%    10
+
+======================================================================
+LOGICBENCH — REASONING ACCURACY
+======================================================================
+
+C1:SinglePass: 47/75 (62.7%)
+
+C1.5:MultiPass: 47/75 (62.7%)
+
+C2:Debate: 12/75 (16.0%)
+
+C2.5:Warrant: 21/75 (28.0%)
+
+C3:Argdown: 42/75 (56.0%)
+
+C4:ArgGated: 2/75 (2.7%)
+  Per-protocol: 2/5 (40.0%) [70 inconclusive]
+
+C5:OpusDebate: 11/75 (14.7%)
+
+C7:ArgdownSolo: 51/75 (68.0%)
+
+C8:Complementary: 50/75 (66.7%)
+
+C9:Routing: 51/75 (68.0%)
+
+======================================================================
+ARGDOWN PARSE METRICS (C3 & C4)
+======================================================================
+
+C3:Argdown (n=205):
+  Proposer parse: 133/205 (64.9%)
+  Attacker parse: 9/205 (4.4%)
+  Defender parse: 2/205 (1.0%)
+
+C4:ArgGated (n=205):
+  Proposer parse: 183/205 (89.3%)
+  Attacker parse: 17/205 (8.3%)
+  Defender parse: 1/205 (0.5%)
+  Inconclusive (gated out): 188/205 (91.7%)
+
+C6:OpusArgdown (n=50):
+  Proposer parse: 46/50 (92.0%)
+  Attacker parse: 26/50 (52.0%)
+  Defender parse: 9/50 (18.0%)
+
+======================================================================
+COST BY CONDITION
+======================================================================
+
+C1:SinglePass: 205 examples, 205 Opus calls, 0 Mercury calls, $3.16
+
+C1.5:MultiPass: 205 examples, 820 Opus calls, 0 Mercury calls, $38.90
+
+C2:Debate: 205 examples, 205 Opus calls, 615 Mercury calls, $24.03
+
+C2.5:Warrant: 205 examples, 205 Opus calls, 615 Mercury calls, $22.98
+
+C3:Argdown: 205 examples, 205 Opus calls, 615 Mercury calls, $7.68
+
+C4:ArgGated: 205 examples, 17 Opus calls, 405 Mercury calls, $0.70
+
+C5:OpusDebate: 205 examples, 820 Opus calls, 0 Mercury calls, $55.64
+
+C6:OpusArgdown: 50 examples, 200 Opus calls, 0 Mercury calls, $9.14
+
+C7:ArgdownSolo: 205 examples, 205 Opus calls, 0 Mercury calls, $9.65
+
+C8:Complementary: 205 examples, 615 Opus calls, 0 Mercury calls, $25.00
+
+C9:Routing: 205 examples, 335 Opus calls, 0 Mercury calls, $11.15
+
+GRAND TOTAL: $208.04
+
+======================================================================
+C9 ROUTING ANALYSIS
+======================================================================
+
+LOGIC routing split: 112 formal (A), 18 informal (B)
+  Route A (formal): 102/112 detection (91.1%)
+  Route B (informal): 18/18 detection (100.0%)
+
+  Fallacy Type                      →A    →B
+  ------------------------------ ----- -----
+  ad hominem                         9     1
+  ad populum                         7     3
+  appeal to emotion                  8     2
+  circular reasoning                 8     2
+  equivocation                       9     1
+  fallacy of credibility             8     2
+  fallacy of extension              10     0
+  fallacy of logic                   9     1
+  fallacy of relevance               7     3
+  false causality                   10     0
+  false dilemma                     10     0
+  faulty generalization              9     1
+  intentional                        8     2
+
+======================================================================
+ANALYSIS COMPLETE
+======================================================================
