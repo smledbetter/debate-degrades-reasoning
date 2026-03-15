@@ -2,6 +2,8 @@
 
 **Steven M. Ledbetter** | March 2026
 
+**Read the paper:** [PDF](single-round-debate-degrades-reasoning.pdf) | [Markdown](single-round-debate-degrades-reasoning.md) | [LaTeX](single-round-debate-degrades-reasoning.tex)
+
 ## Key Finding
 
 Every single-round adversarial debate condition tested makes LLM reasoning worse in symmetric settings (same model, same information for debaters and judge). The degradation persists when frontier-model debaters replace cheap ones — the problem is the format, not the capability.
@@ -31,12 +33,6 @@ Every single-round adversarial debate condition tested makes LLM reasoning worse
 
 ![Routing Analysis](figures/fig6_routing.png)
 *Figure 6: C9 routing analysis. The classifier over-routes to formal analysis (112/130), missing informal fallacies.*
-
-## Paper
-
-The full paper is [`draft-2.md`](draft-2.md) (the current and canonical draft).
-
-**Abstract:** The dominant proposal for scalable AI oversight is adversarial debate. I tested it in the symmetric setting across 2,100 evaluations, 11 conditions, two benchmarks, and two LLMs. Every single-round debate condition scores lower than single-pass baseline. Debater capability does not explain the degradation. Structure partially rescues what capability cannot — Argdown notation improves cheap-model debate on formal reasoning by 3.5x. The only architecture that reliably matches baseline is complementary coverage, a non-adversarial synthesis of specialist analyses. Debate requires information or capability asymmetry to provide net benefit.
 
 ## Study Design
 
@@ -71,44 +67,21 @@ The full paper is [`draft-2.md`](draft-2.md) (the current and canonical draft).
 ## Repository Structure
 
 ```
-├── draft-2.md                 # Full paper (canonical draft)
+├── single-round-debate-degrades-reasoning.pdf  # Paper (PDF, 25 pages)
+├── single-round-debate-degrades-reasoning.md   # Paper (Markdown)
+├── single-round-debate-degrades-reasoning.tex  # Paper (LaTeX source)
 ├── STUDY_SPEC.md              # Pre-registered study specification
 ├── LIMITATIONS.md             # Comprehensive limitations accounting
 ├── data/
-│   ├── corpus.jsonl           # 205 evaluation examples (130 LOGIC + 75 LogicBench)
-│   └── LogicBench/            # LogicBench dataset files
+│   └── corpus.jsonl           # 205 evaluation examples (130 LOGIC + 75 LogicBench)
 ├── results/
 │   ├── raw_results.jsonl      # All 2,100 evaluation results with full API responses
 │   ├── analysis_full.txt      # Per-condition accuracy breakdowns
 │   ├── per_example.csv        # Per-example results for reanalysis
 │   └── statistical_tests.txt  # Full statistical analysis (Cochran's Q, McNemar's, CIs)
-├── figures/
-│   ├── fig1_detection.png/svg # LOGIC detection accuracy by condition
-│   ├── fig2_logicbench.png/svg# LogicBench accuracy by condition
-│   ├── fig3_heatmap.png/svg   # Detection accuracy heatmap (fallacy type x condition)
-│   ├── fig4_cost_accuracy.png/svg # Cost vs accuracy scatter
-│   ├── fig5_degradation.png/svg   # Grouped bar: baseline vs debate vs complementary
-│   └── fig6_routing.png/svg   # C9 routing analysis
-├── scripts/
-│   ├── run_study.py           # Main experiment runner
-│   ├── analyze.py             # Results analysis
-│   ├── generate_figures.py    # Figure generation (matplotlib)
-│   ├── statistical_tests.py   # Statistical analysis (Cochran's Q, McNemar's)
-│   ├── export_csv.py          # Export per-example CSV
-│   ├── fallacy_taxonomy.py    # Fallacy classification taxonomy
-│   ├── sample_corpus.py       # Corpus construction
-│   └── validate_argdown.js    # Argdown parser wrapper
-├── prompts/                   # All 34 prompt templates used across conditions
-│   ├── c1_single_pass.md
-│   ├── c2_proposer.md
-│   ├── c2_attacker.md
-│   ├── c2_defender.md
-│   ├── c2_judge.md
-│   ├── c8_formal_analyst.md
-│   ├── c8_informal_analyst.md
-│   ├── c8_synthesis_judge.md
-│   └── ... (34 total)
-├── logs/                      # Experiment execution logs
+├── figures/                   # 6 figures (PNG + SVG)
+├── scripts/                   # 8 Python + 1 JS (run, analyze, figures, stats)
+├── prompts/                   # All 38 prompt templates used across conditions
 ├── requirements.txt           # Python dependencies
 └── LICENSE                    # MIT
 ```
